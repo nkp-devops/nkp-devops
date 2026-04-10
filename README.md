@@ -45,7 +45,7 @@
 | [terraform-aws-eks-modules](https://github.com/nkp-devops/terraform-aws-eks-modules) | Reusable Terraform modules for EKS provisioning | Terraform, AWS |
 | [ansible-k8s-provisioning](https://github.com/nkp-devops/ansible-k8s-provisioning) | Ansible playbooks for Kubernetes cluster setup | Ansible, Kubernetes |
 | [kubernetes-security-configs](https://github.com/nkp-devops/kubernetes-security-configs) | K8s security policies and configurations | Kubernetes, OPA |
-| [ci-cd-pipeline-templates](https://github.com/nkp-devops/ci-cd-pipeline-templates) | Reusable GitHub Actions pipeline templates | GitHub Actions |
+| [ci-cd-pipeline-templates](https://github.com/nkp-devops/ci-cd-pipeline-templates) | Reusable Jenkins pipeline templates | Jenkins |
 | [python-devops-scripts](https://github.com/nkp-devops/python-devops-scripts) | Python automation scripts for DevOps tasks | Python, Bash |
 
 ---
