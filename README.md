@@ -63,4 +63,4 @@
 ---
 
 ## 🤝 Connect With Me
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:niranjan.kp0402@gmail.com)
+mailto:niranjan.kp0402@gmail.com
